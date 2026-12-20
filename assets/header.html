@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- Source for header.png. Render: Chrome headless, 1280x360, scale 2, transparent background. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900&display=block">
+<style>
+  :root{--accent:#FF5B14;--accent-big:#EA4700;--tint:#F9E3DF;--cream:#F6EEE8;--paper:#FDF8F4;--ink:#141414;}
+  html,body{margin:0;padding:0;background:transparent;}
+  body{width:1280px;height:360px;overflow:hidden;font-family:'Archivo',system-ui,sans-serif;}
+  .wrap{position:relative;width:1280px;height:360px;border-radius:28px;overflow:hidden;
+        background:linear-gradient(180deg,var(--tint) 0%,#F8E6E1 70%,var(--cream) 100%);}
+  svg.loops{position:absolute;inset:0;}
+  svg.loops path{fill:none;stroke:var(--accent);stroke-width:36;stroke-linecap:round;}
+  .title{position:absolute;left:370px;top:112px;}
+  h1{margin:0;color:var(--accent-big);font-stretch:62%;font-weight:800;text-transform:uppercase;
+     line-height:.86;letter-spacing:-.005em;font-size:128px;white-space:nowrap;}
+  .sub{margin:22px 0 0 6px;color:var(--ink);font-size:24px;font-weight:500;letter-spacing:-.01em;}
+  .pill{position:absolute;display:inline-block;background:var(--ink);color:var(--paper);border-radius:99px;
+        padding:.55em 1.15em;font-size:20px;font-weight:500;line-height:1.1;white-space:nowrap;}
+  .pa{left:-215px;top:118px;rotate:-8deg;}
+  .pb{left:420px;top:-50px;rotate:3deg;}
+  .pc{right:44px;top:290px;rotate:-4deg;background:var(--paper);color:var(--ink);}
+  .pc i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:.08em;}
+</style></head>
+<body><div class="wrap">
+  <svg class="loops" width="1280" height="360" viewBox="0 0 1280 360" aria-hidden="true">
+    <path d="M-40 50 C 110 30, 230 110, 195 185 C 160 260, 40 235, 75 170 C 110 105, 275 160, 300 245 C 322 315, 275 350, 225 400"/>
+    <path d="M1320 70 C 1230 40, 1170 -10, 1190 -40" stroke-width="30"/>
+  </svg>
+  <div class="title">
+    <h1>Surya Pradipta</h1>
+    <p class="sub">I build the integrations that let hospital systems talk to each other.</p>
+    <span class="pill pa">Backend engineer</span>
+    <span class="pill pb">Java · Spring · FHIR</span>
+  </div>
+  <span class="pill pc"><i></i>Healthcare integrations · AI</span>
+</div></body></html>
